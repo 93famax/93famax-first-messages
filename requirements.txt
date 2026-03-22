@@ -1,0 +1,1 @@
+# Pas de dépendances externes, tout est en stdlib Python
